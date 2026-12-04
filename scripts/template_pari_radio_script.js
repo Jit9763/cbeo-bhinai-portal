@@ -48,6 +48,22 @@ function fixAllDec04AndSyncNow() {
     pendSheet.getRange("B1").setNumberFormat("@").setValue("04-12-2026");
   }
 
+  // 2b. Update missing School_Email values in School_Master directly from SCHOOLS_DATA
+  var smSheet = ss.getSheetByName("School_Master");
+  if (smSheet && smSheet.getLastRow() > 1) {
+    var smRows = smSheet.getDataRange().getValues();
+    for (var sr = 1; sr < smRows.length; sr++) {
+      var lbl = String(smRows[sr][0] || "").trim();
+      var curEm = String(smRows[sr][5] || "").trim();
+      if (!curEm || curEm.indexOf("@") === -1) {
+        var meta = findSchoolMeta(lbl);
+        if (meta && meta.email && meta.email.indexOf("@") !== -1) {
+          smSheet.getRange(sr + 1, 6).setValue(meta.email);
+        }
+      }
+    }
+  }
+
   // 3. Reinstall OnFormSubmit trigger, 6:00 AM Daily Auto Date Switcher, and 30-Min Auto Email Retry Cloud trigger
   setupDecemberSubmitTrigger(ss);
   setupDailyAutoTrigger();

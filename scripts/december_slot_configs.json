@@ -1,0 +1,2654 @@
+[
+  {
+    "meta": {
+      "id": "04A",
+      "slot_key": "04-12-2026 | पारी 1",
+      "date": "04-12-2026",
+      "date_label": "04.12.2026 (शुक्रवार)",
+      "pari": "pari1",
+      "pari_label": "प्रथम पारी (Morning)"
+    },
+    "groups": [
+      {
+        "signature": "9: गणित",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "गणित"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "महात्मा गांधी राजकीय विद्यालय, बांदनवाड़ा (221770)",
+            "code": "221770",
+            "name": "महात्मा गांधी राजकीय विद्यालय, बांदनवाड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO BANDANWARA",
+            "email": "ggssbandanwara@gmail.com",
+            "mobile": "9649149083"
+          },
+          {
+            "label": "रा.उ.मा.वि. बांदनवाड़ा (221769)",
+            "code": "221769",
+            "name": "रा.उ.मा.वि. बांदनवाड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO BANDANWARA",
+            "email": "gsssbandanwara3579@gmail.com",
+            "mobile": "9587293842"
+          },
+          {
+            "label": "महात्मा गांधी राजकीय विद्यालय, भिनाय (221778)",
+            "code": "221778",
+            "name": "महात्मा गांधी राजकीय विद्यालय, भिनाय",
+            "stype": "राजकीय",
+            "peeo": "PEEO BHINAY",
+            "email": "ggirlshrsecbhinai@gmail.com",
+            "mobile": "9468855086"
+          },
+          {
+            "label": "रा.उ.मा.वि. भिनाय (221780)",
+            "code": "221780",
+            "name": "रा.उ.मा.वि. भिनाय",
+            "stype": "राजकीय",
+            "peeo": "PEEO BHINAY",
+            "email": "principalbhinai123@gmail.com",
+            "mobile": "9549240545"
+          },
+          {
+            "label": "रा.उ.मा.वि. बूबकिया (221763)",
+            "code": "221763",
+            "name": "रा.उ.मा.वि. बूबकिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO BOOBKIYA",
+            "email": "gssboobkiya@gmail.com",
+            "mobile": "9252068645"
+          },
+          {
+            "label": "रा.उ.मा.वि. छछून्दरा (221787)",
+            "code": "221787",
+            "name": "रा.उ.मा.वि. छछून्दरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHHACHHUNDRA",
+            "email": "gsschhachhundrabhinai@gmail.com",
+            "mobile": "9413781124"
+          },
+          {
+            "label": "महात्मा गांधी राजकीय विद्यालय, देवलिया कलां (221753)",
+            "code": "221753",
+            "name": "महात्मा गांधी राजकीय विद्यालय, देवलिया कलां",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEOLIYA KALAN",
+            "email": "gssdevliyakala@gmail.com",
+            "mobile": "9829835751"
+          },
+          {
+            "label": "रा.उ.मा.वि. देवरिया (488941)",
+            "code": "488941",
+            "name": "रा.उ.मा.वि. देवरिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEVPURA",
+            "email": "gsssdevriya@gmail.com",
+            "mobile": "9414550658"
+          },
+          {
+            "label": "रा.उ.मा.वि. रूपपुरा (410704)",
+            "code": "410704",
+            "name": "रा.उ.मा.वि. रूपपुरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEVPURA",
+            "email": "basurmamta238@gmail.com",
+            "mobile": "9413225666"
+          },
+          {
+            "label": "रा.उ.मा.वि. एकलसिंघा (221786)",
+            "code": "221786",
+            "name": "रा.उ.मा.वि. एकलसिंघा",
+            "stype": "राजकीय",
+            "peeo": "PEEO EKALSEENGA",
+            "email": "gsssekalsingha2014@gmail.com",
+            "mobile": "7728052397"
+          },
+          {
+            "label": "पीएम श्री रा.उ.मा.वि. बगराई (485030)",
+            "code": "485030",
+            "name": "पीएम श्री रा.उ.मा.वि. बगराई",
+            "stype": "राजकीय",
+            "peeo": "PEEO GURHA KHURD",
+            "email": "pmshrigsssbagrai@gmail.com",
+            "mobile": "9929527319"
+          },
+          {
+            "label": "रा.उ.मा.वि. कनाई कलां (221765)",
+            "code": "221765",
+            "name": "रा.उ.मा.वि. कनाई कलां",
+            "stype": "राजकीय",
+            "peeo": "PEEO KANAI KALAN",
+            "email": "kanaikalaschool@gmail.com",
+            "mobile": "9166233899"
+          },
+          {
+            "label": "रा.उ.मा.वि. निमेड़ा (401778)",
+            "code": "401778",
+            "name": "रा.उ.मा.वि. निमेड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO KANAI KALAN",
+            "email": "dc276954@gmail.com",
+            "mobile": "9461249418"
+          },
+          {
+            "label": "रा.उ.मा.वि. करांटी (221773)",
+            "code": "221773",
+            "name": "रा.उ.मा.वि. करांटी",
+            "stype": "राजकीय",
+            "peeo": "PEEO KARATI",
+            "email": "karantigsss@gmail.com",
+            "mobile": "9950736300"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. खेड़ी (488791)",
+            "code": "488791",
+            "name": "रा.बा.उ.मा.वि. खेड़ी",
+            "stype": "राजकीय",
+            "peeo": "PEEO KARATI",
+            "email": "meetakshara.bhati@gmail.com",
+            "mobile": "8094606900"
+          },
+          {
+            "label": "रा.उ.मा.वि. कैरोट (जेतपुरा) (221767)",
+            "code": "221767",
+            "name": "रा.उ.मा.वि. कैरोट (जेतपुरा)",
+            "stype": "राजकीय",
+            "peeo": "PEEO KEROT",
+            "email": "principalkairot@gmail.com",
+            "mobile": "9929526324"
+          },
+          {
+            "label": "रा.उ.मा.वि. जेतपुरा (221768)",
+            "code": "221768",
+            "name": "रा.उ.मा.वि. जेतपुरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO KEROT",
+            "email": "govt.sec.school.jetpura@gmail.com",
+            "mobile": "9414942132"
+          },
+          {
+            "label": "रा.उ.मा.वि. कुम्हारिया (221777)",
+            "code": "221777",
+            "name": "रा.उ.मा.वि. कुम्हारिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO KUMHARIYA",
+            "email": "Gssskumhariya108@gmail.com",
+            "mobile": "9460690289"
+          },
+          {
+            "label": "रा.उ.मा.वि. निमेड़ा (221761)",
+            "code": "221761",
+            "name": "रा.उ.मा.वि. निमेड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO LAMGARA",
+            "email": "gssnimeda15815@gmail.com",
+            "mobile": "9462905104"
+          },
+          {
+            "label": "रा.उ.मा.वि. नांदसी (221756)",
+            "code": "221756",
+            "name": "रा.उ.मा.वि. नांदसी",
+            "stype": "राजकीय",
+            "peeo": "PEEO NANDSI",
+            "email": "pgsssnandsi@gmail.com",
+            "mobile": "9001637473"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. नांदसी (410632)",
+            "code": "410632",
+            "name": "रा.बा.उ.मा.वि. नांदसी",
+            "stype": "राजकीय",
+            "peeo": "PEEO NANDSI",
+            "email": "Sureshmaan649@gmail.com",
+            "mobile": "7073800244"
+          },
+          {
+            "label": "रा.उ.मा.वि. पाडंगा (221788)",
+            "code": "221788",
+            "name": "रा.उ.मा.वि. पाडंगा",
+            "stype": "राजकीय",
+            "peeo": "PEEO PADANGA",
+            "email": "gssspadanga@gmail.com",
+            "mobile": "7877090975"
+          },
+          {
+            "label": "रा.उ.मा.वि. हीरापुरा (221784)",
+            "code": "221784",
+            "name": "रा.उ.मा.वि. हीरापुरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO RAMMALIA",
+            "email": "gssheerapura15695@gmail.com",
+            "mobile": "9829219564"
+          },
+          {
+            "label": "रा.उ.मा.वि. झीपिया (221776)",
+            "code": "221776",
+            "name": "रा.उ.मा.वि. झीपिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO RATAKOT",
+            "email": "gssjhipia@gmail.com",
+            "mobile": "9468751626"
+          },
+          {
+            "label": "रा.उ.मा.वि. सिंगावल (221781)",
+            "code": "221781",
+            "name": "रा.उ.मा.वि. सिंगावल",
+            "stype": "राजकीय",
+            "peeo": "PEEO SINGAWAL",
+            "email": "singawalschool1234@gmail.com",
+            "mobile": "8290911983"
+          },
+          {
+            "label": "रा.उ.मा.वि. सोबड़ी (221782)",
+            "code": "221782",
+            "name": "रा.उ.मा.वि. सोबड़ी",
+            "stype": "राजकीय",
+            "peeo": "PEEO SOBRI",
+            "email": "gsssobri@gmail.com",
+            "mobile": "9829487158"
+          },
+          {
+            "label": "टैगोर ग्लोबल स्कूल, एकलसिंघा (P55700)",
+            "code": "P55700",
+            "name": "टैगोर ग्लोबल स्कूल, एकलसिंघा",
+            "stype": "निजी",
+            "peeo": "PEEO EKALSEENGA",
+            "email": "ravishankarshamra@gmail.com",
+            "mobile": "9251300400"
+          },
+          {
+            "label": "द्रोणाचार्य माध्यमिक विद्यालय, भिनाय (P16968)",
+            "code": "P16968",
+            "name": "द्रोणाचार्य माध्यमिक विद्यालय, भिनाय",
+            "stype": "निजी",
+            "peeo": "PEEO BHINAY",
+            "email": "abmk654@gmail.com",
+            "mobile": "9252971704"
+          },
+          {
+            "label": "सन राइज कॉन्वेंट स्कूल, भिनाय (P19678)",
+            "code": "P19678",
+            "name": "सन राइज कॉन्वेंट स्कूल, भिनाय",
+            "stype": "निजी",
+            "peeo": "PEEO BHINAY",
+            "email": "",
+            "mobile": "9413202086"
+          },
+          {
+            "label": "सम्राट इंटरनेशनल स्कूल, बांदनवाड़ा (P16964)",
+            "code": "P16964",
+            "name": "सम्राट इंटरनेशनल स्कूल, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "samratschool2010@gmail.com",
+            "mobile": "9950000855"
+          },
+          {
+            "label": "सिद्धार्थ इंटरनेशनल स्कूल, बांदनवाड़ा (P19054)",
+            "code": "P19054",
+            "name": "सिद्धार्थ इंटरनेशनल स्कूल, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "narendrasenuep@gmail.com",
+            "mobile": "9784505003"
+          }
+        ]
+      },
+      {
+        "signature": "9: गणित | 12: भूगोल",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "गणित"
+            ]
+          },
+          {
+            "class": "12",
+            "subjects": [
+              "भूगोल"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "रा.उ.मा.वि. रेलवे कॉलोनी, बांदनवाड़ा (221771)",
+            "code": "221771",
+            "name": "रा.उ.मा.वि. रेलवे कॉलोनी, बांदनवाड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO BANDANWARA",
+            "email": "gssrcb@gmail.com",
+            "mobile": "8949599466"
+          },
+          {
+            "label": "रा.उ.मा.वि. बड़गांव (सूरखण्ड) (221764)",
+            "code": "221764",
+            "name": "रा.उ.मा.वि. बड़गांव (सूरखण्ड)",
+            "stype": "राजकीय",
+            "peeo": "PEEO BARGAON",
+            "email": "gahssbadgaon2015@gmail.com",
+            "mobile": "9001450275"
+          },
+          {
+            "label": "रा.उ.मा.वि. बड़ली (221755)",
+            "code": "221755",
+            "name": "रा.उ.मा.वि. बड़ली",
+            "stype": "राजकीय",
+            "peeo": "PEEO BARLI",
+            "email": "gsssbarliajm@gmail.com",
+            "mobile": "9950985201"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. बड़ली (506830)",
+            "code": "506830",
+            "name": "रा.बा.उ.मा.वि. बड़ली",
+            "stype": "राजकीय",
+            "peeo": "PEEO BARLI",
+            "email": "pukhrajdev1977@gmail.com",
+            "mobile": "9667157047"
+          },
+          {
+            "label": "रा.उ.मा.वि. पीपलिया (485033)",
+            "code": "485033",
+            "name": "रा.उ.मा.वि. पीपलिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO BOOBKIYA",
+            "email": "balveerujjawal85@gmail.com",
+            "mobile": "9784793783"
+          },
+          {
+            "label": "रा.उ.मा.वि. चापानेरी (221758)",
+            "code": "221758",
+            "name": "रा.उ.मा.वि. चापानेरी",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHAPANERI",
+            "email": "gssschampaneri@gmail.com",
+            "mobile": "9462507510"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. चापानेरी (494626)",
+            "code": "494626",
+            "name": "रा.बा.उ.मा.वि. चापानेरी",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHAPANERI",
+            "email": "buntychopdar@gmail.com",
+            "mobile": "9602676785"
+          },
+          {
+            "label": "रा.उ.मा.वि. सेदरिया (488946)",
+            "code": "488946",
+            "name": "रा.उ.मा.वि. सेदरिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHHACHHUNDRA",
+            "email": "ritusharmaajm0145@gmail.com",
+            "mobile": "9829790044"
+          },
+          {
+            "label": "पीएम श्री रा.उ.मा.वि. देवलिया कलां (221754)",
+            "code": "221754",
+            "name": "पीएम श्री रा.उ.मा.वि. देवलिया कलां",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEOLIYA KALAN",
+            "email": "deoliakalan105@gmail.com",
+            "mobile": "9414343109"
+          },
+          {
+            "label": "रा.उ.मा.वि. धांतोल (221783)",
+            "code": "221783",
+            "name": "रा.उ.मा.वि. धांतोल",
+            "stype": "राजकीय",
+            "peeo": "PEEO DHANTOL",
+            "email": "gssdhantol2013@gmail.com",
+            "mobile": "9413695182"
+          },
+          {
+            "label": "रा.उ.मा.वि. गुढ़ा खुर्द (221762)",
+            "code": "221762",
+            "name": "रा.उ.मा.वि. गुढ़ा खुर्द",
+            "stype": "राजकीय",
+            "peeo": "PEEO GURHA KHURD",
+            "email": "govt.ss.gudhakhurd.bhinai@gmail.com",
+            "mobile": "9414554344"
+          },
+          {
+            "label": "रा.उ.मा.वि. खेड़ी (221774)",
+            "code": "221774",
+            "name": "रा.उ.मा.वि. खेड़ी",
+            "stype": "राजकीय",
+            "peeo": "PEEO KARATI",
+            "email": "khedigss@gmail.com",
+            "mobile": "8107098772"
+          },
+          {
+            "label": "रा.उ.मा.वि. गनाहेड़ा (221760)",
+            "code": "221760",
+            "name": "रा.उ.मा.वि. गनाहेड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO LAMGARA",
+            "email": "gssganaherabhinai@gmail.com",
+            "mobile": "9461981723"
+          },
+          {
+            "label": "रा.उ.मा.वि. लामगरा (221759)",
+            "code": "221759",
+            "name": "रा.उ.मा.वि. लामगरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO LAMGARA",
+            "email": "gsslamgara@gmail.com",
+            "mobile": "9413134849"
+          },
+          {
+            "label": "रा.उ.मा.वि. नागोला (221772)",
+            "code": "221772",
+            "name": "रा.उ.मा.वि. नागोला",
+            "stype": "राजकीय",
+            "peeo": "PEEO NAGOLA",
+            "email": "gsssnagola79@gmail.com",
+            "mobile": "8955306674"
+          },
+          {
+            "label": "रा.उ.मा.वि. बडला (नागोला) (488781)",
+            "code": "488781",
+            "name": "रा.उ.मा.वि. बडला (नागोला)",
+            "stype": "राजकीय",
+            "peeo": "PEEO NAGOLA",
+            "email": "oprenusen@gmail.com",
+            "mobile": "9413682497"
+          },
+          {
+            "label": "रा.उ.मा.वि. कुरथल (221757)",
+            "code": "221757",
+            "name": "रा.उ.मा.वि. कुरथल",
+            "stype": "राजकीय",
+            "peeo": "PEEO NANDSI",
+            "email": "govtkurthalajm@gmail.com",
+            "mobile": "9829157423"
+          },
+          {
+            "label": "रा.उ.मा.वि. पाडलिया (221766)",
+            "code": "221766",
+            "name": "रा.उ.मा.वि. पाडलिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO PADALIYA",
+            "email": "gsspadliya@gmail.com",
+            "mobile": "9549364023"
+          },
+          {
+            "label": "रा.उ.मा.वि. राममालिया (221785)",
+            "code": "221785",
+            "name": "रा.उ.मा.वि. राममालिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO RAMMALIA",
+            "email": "ghss.rammaliya@gmail.com",
+            "mobile": "9928328808"
+          },
+          {
+            "label": "रा.उ.मा.वि. राताकोट (221775)",
+            "code": "221775",
+            "name": "रा.उ.मा.वि. राताकोट",
+            "stype": "राजकीय",
+            "peeo": "PEEO RATAKOT",
+            "email": "gssratakot@gmail.com",
+            "mobile": "9887753471"
+          },
+          {
+            "label": "रा.उ.मा.वि. घणा (488897)",
+            "code": "488897",
+            "name": "रा.उ.मा.वि. घणा",
+            "stype": "राजकीय",
+            "peeo": "PEEO SOBRI",
+            "email": "gsssghana401@gmail.com",
+            "mobile": "9928994663"
+          },
+          {
+            "label": "कुचामन शिक्षण संस्थान, बांदनवाड़ा (P48759)",
+            "code": "P48759",
+            "name": "कुचामन शिक्षण संस्थान, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "kuchamanshikshansansthan@gmail.com",
+            "mobile": "7877235353"
+          },
+          {
+            "label": "सुमेर उच्च माध्यमिक विद्यालय, भिनाय (P16865)",
+            "code": "P16865",
+            "name": "सुमेर उच्च माध्यमिक विद्यालय, भिनाय",
+            "stype": "निजी",
+            "peeo": "PEEO BHINAY",
+            "email": "ssssbhinai@gmail.com",
+            "mobile": "8078661911"
+          }
+        ]
+      },
+      {
+        "signature": "9: गणित | 11: अंग्रेजी साहित्य | 12: भूगोल",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "गणित"
+            ]
+          },
+          {
+            "class": "11",
+            "subjects": [
+              "अंग्रेजी साहित्य"
+            ]
+          },
+          {
+            "class": "12",
+            "subjects": [
+              "भूगोल"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "गुरुकुल केसरी पब्लिक माध्यमिक विद्यालय, बांदनवाड़ा (P16099)",
+            "code": "P16099",
+            "name": "गुरुकुल केसरी पब्लिक माध्यमिक विद्यालय, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "",
+            "mobile": "9829395917"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "meta": {
+      "id": "04B",
+      "slot_key": "04-12-2026 | पारी 2",
+      "date": "04-12-2026",
+      "date_label": "04.12.2026 (शुक्रवार)",
+      "pari": "pari2",
+      "pari_label": "द्वितीय पारी (Afternoon)"
+    },
+    "groups": [
+      {
+        "signature": "10: गणित",
+        "classes": [
+          {
+            "class": "10",
+            "subjects": [
+              "गणित"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "महात्मा गांधी राजकीय विद्यालय, बांदनवाड़ा (221770)",
+            "code": "221770",
+            "name": "महात्मा गांधी राजकीय विद्यालय, बांदनवाड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO BANDANWARA",
+            "email": "ggssbandanwara@gmail.com",
+            "mobile": "9649149083"
+          },
+          {
+            "label": "रा.उ.मा.वि. बांदनवाड़ा (221769)",
+            "code": "221769",
+            "name": "रा.उ.मा.वि. बांदनवाड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO BANDANWARA",
+            "email": "gsssbandanwara3579@gmail.com",
+            "mobile": "9587293842"
+          },
+          {
+            "label": "महात्मा गांधी राजकीय विद्यालय, भिनाय (221778)",
+            "code": "221778",
+            "name": "महात्मा गांधी राजकीय विद्यालय, भिनाय",
+            "stype": "राजकीय",
+            "peeo": "PEEO BHINAY",
+            "email": "ggirlshrsecbhinai@gmail.com",
+            "mobile": "9468855086"
+          },
+          {
+            "label": "रा.उ.मा.वि. भिनाय (221780)",
+            "code": "221780",
+            "name": "रा.उ.मा.वि. भिनाय",
+            "stype": "राजकीय",
+            "peeo": "PEEO BHINAY",
+            "email": "principalbhinai123@gmail.com",
+            "mobile": "9549240545"
+          },
+          {
+            "label": "रा.उ.मा.वि. बूबकिया (221763)",
+            "code": "221763",
+            "name": "रा.उ.मा.वि. बूबकिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO BOOBKIYA",
+            "email": "gssboobkiya@gmail.com",
+            "mobile": "9252068645"
+          },
+          {
+            "label": "रा.उ.मा.वि. छछून्दरा (221787)",
+            "code": "221787",
+            "name": "रा.उ.मा.वि. छछून्दरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHHACHHUNDRA",
+            "email": "gsschhachhundrabhinai@gmail.com",
+            "mobile": "9413781124"
+          },
+          {
+            "label": "महात्मा गांधी राजकीय विद्यालय, देवलिया कलां (221753)",
+            "code": "221753",
+            "name": "महात्मा गांधी राजकीय विद्यालय, देवलिया कलां",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEOLIYA KALAN",
+            "email": "gssdevliyakala@gmail.com",
+            "mobile": "9829835751"
+          },
+          {
+            "label": "रा.उ.मा.वि. देवरिया (488941)",
+            "code": "488941",
+            "name": "रा.उ.मा.वि. देवरिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEVPURA",
+            "email": "gsssdevriya@gmail.com",
+            "mobile": "9414550658"
+          },
+          {
+            "label": "रा.उ.मा.वि. रूपपुरा (410704)",
+            "code": "410704",
+            "name": "रा.उ.मा.वि. रूपपुरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEVPURA",
+            "email": "basurmamta238@gmail.com",
+            "mobile": "9413225666"
+          },
+          {
+            "label": "रा.उ.मा.वि. एकलसिंघा (221786)",
+            "code": "221786",
+            "name": "रा.उ.मा.वि. एकलसिंघा",
+            "stype": "राजकीय",
+            "peeo": "PEEO EKALSEENGA",
+            "email": "gsssekalsingha2014@gmail.com",
+            "mobile": "7728052397"
+          },
+          {
+            "label": "रा.उ.मा.वि. कनाई कलां (221765)",
+            "code": "221765",
+            "name": "रा.उ.मा.वि. कनाई कलां",
+            "stype": "राजकीय",
+            "peeo": "PEEO KANAI KALAN",
+            "email": "kanaikalaschool@gmail.com",
+            "mobile": "9166233899"
+          },
+          {
+            "label": "रा.उ.मा.वि. निमेड़ा (401778)",
+            "code": "401778",
+            "name": "रा.उ.मा.वि. निमेड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO KANAI KALAN",
+            "email": "dc276954@gmail.com",
+            "mobile": "9461249418"
+          },
+          {
+            "label": "रा.उ.मा.वि. करांटी (221773)",
+            "code": "221773",
+            "name": "रा.उ.मा.वि. करांटी",
+            "stype": "राजकीय",
+            "peeo": "PEEO KARATI",
+            "email": "karantigsss@gmail.com",
+            "mobile": "9950736300"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. खेड़ी (488791)",
+            "code": "488791",
+            "name": "रा.बा.उ.मा.वि. खेड़ी",
+            "stype": "राजकीय",
+            "peeo": "PEEO KARATI",
+            "email": "meetakshara.bhati@gmail.com",
+            "mobile": "8094606900"
+          },
+          {
+            "label": "रा.उ.मा.वि. कैरोट (जेतपुरा) (221767)",
+            "code": "221767",
+            "name": "रा.उ.मा.वि. कैरोट (जेतपुरा)",
+            "stype": "राजकीय",
+            "peeo": "PEEO KEROT",
+            "email": "principalkairot@gmail.com",
+            "mobile": "9929526324"
+          },
+          {
+            "label": "रा.उ.मा.वि. जेतपुरा (221768)",
+            "code": "221768",
+            "name": "रा.उ.मा.वि. जेतपुरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO KEROT",
+            "email": "govt.sec.school.jetpura@gmail.com",
+            "mobile": "9414942132"
+          },
+          {
+            "label": "रा.उ.मा.वि. कुम्हारिया (221777)",
+            "code": "221777",
+            "name": "रा.उ.मा.वि. कुम्हारिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO KUMHARIYA",
+            "email": "Gssskumhariya108@gmail.com",
+            "mobile": "9460690289"
+          },
+          {
+            "label": "रा.उ.मा.वि. निमेड़ा (221761)",
+            "code": "221761",
+            "name": "रा.उ.मा.वि. निमेड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO LAMGARA",
+            "email": "gssnimeda15815@gmail.com",
+            "mobile": "9462905104"
+          },
+          {
+            "label": "रा.उ.मा.वि. नांदसी (221756)",
+            "code": "221756",
+            "name": "रा.उ.मा.वि. नांदसी",
+            "stype": "राजकीय",
+            "peeo": "PEEO NANDSI",
+            "email": "pgsssnandsi@gmail.com",
+            "mobile": "9001637473"
+          },
+          {
+            "label": "रा.उ.मा.वि. पाडंगा (221788)",
+            "code": "221788",
+            "name": "रा.उ.मा.वि. पाडंगा",
+            "stype": "राजकीय",
+            "peeo": "PEEO PADANGA",
+            "email": "gssspadanga@gmail.com",
+            "mobile": "7877090975"
+          },
+          {
+            "label": "रा.उ.मा.वि. हीरापुरा (221784)",
+            "code": "221784",
+            "name": "रा.उ.मा.वि. हीरापुरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO RAMMALIA",
+            "email": "gssheerapura15695@gmail.com",
+            "mobile": "9829219564"
+          },
+          {
+            "label": "रा.उ.मा.वि. सिंगावल (221781)",
+            "code": "221781",
+            "name": "रा.उ.मा.वि. सिंगावल",
+            "stype": "राजकीय",
+            "peeo": "PEEO SINGAWAL",
+            "email": "singawalschool1234@gmail.com",
+            "mobile": "8290911983"
+          },
+          {
+            "label": "रा.उ.मा.वि. सोबड़ी (221782)",
+            "code": "221782",
+            "name": "रा.उ.मा.वि. सोबड़ी",
+            "stype": "राजकीय",
+            "peeo": "PEEO SOBRI",
+            "email": "gsssobri@gmail.com",
+            "mobile": "9829487158"
+          },
+          {
+            "label": "टैगोर ग्लोबल स्कूल, एकलसिंघा (P55700)",
+            "code": "P55700",
+            "name": "टैगोर ग्लोबल स्कूल, एकलसिंघा",
+            "stype": "निजी",
+            "peeo": "PEEO EKALSEENGA",
+            "email": "ravishankarshamra@gmail.com",
+            "mobile": "9251300400"
+          },
+          {
+            "label": "द्रोणाचार्य माध्यमिक विद्यालय, भिनाय (P16968)",
+            "code": "P16968",
+            "name": "द्रोणाचार्य माध्यमिक विद्यालय, भिनाय",
+            "stype": "निजी",
+            "peeo": "PEEO BHINAY",
+            "email": "abmk654@gmail.com",
+            "mobile": "9252971704"
+          },
+          {
+            "label": "सन राइज कॉन्वेंट स्कूल, भिनाय (P19678)",
+            "code": "P19678",
+            "name": "सन राइज कॉन्वेंट स्कूल, भिनाय",
+            "stype": "निजी",
+            "peeo": "PEEO BHINAY",
+            "email": "",
+            "mobile": "9413202086"
+          },
+          {
+            "label": "सम्राट इंटरनेशनल स्कूल, बांदनवाड़ा (P16964)",
+            "code": "P16964",
+            "name": "सम्राट इंटरनेशनल स्कूल, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "samratschool2010@gmail.com",
+            "mobile": "9950000855"
+          },
+          {
+            "label": "सिद्धार्थ इंटरनेशनल स्कूल, बांदनवाड़ा (P19054)",
+            "code": "P19054",
+            "name": "सिद्धार्थ इंटरनेशनल स्कूल, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "narendrasenuep@gmail.com",
+            "mobile": "9784505003"
+          }
+        ]
+      },
+      {
+        "signature": "10: गणित | 11: भूगोल",
+        "classes": [
+          {
+            "class": "10",
+            "subjects": [
+              "गणित"
+            ]
+          },
+          {
+            "class": "11",
+            "subjects": [
+              "भूगोल"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "रा.उ.मा.वि. रेलवे कॉलोनी, बांदनवाड़ा (221771)",
+            "code": "221771",
+            "name": "रा.उ.मा.वि. रेलवे कॉलोनी, बांदनवाड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO BANDANWARA",
+            "email": "gssrcb@gmail.com",
+            "mobile": "8949599466"
+          },
+          {
+            "label": "रा.उ.मा.वि. बड़गांव (सूरखण्ड) (221764)",
+            "code": "221764",
+            "name": "रा.उ.मा.वि. बड़गांव (सूरखण्ड)",
+            "stype": "राजकीय",
+            "peeo": "PEEO BARGAON",
+            "email": "gahssbadgaon2015@gmail.com",
+            "mobile": "9001450275"
+          },
+          {
+            "label": "रा.उ.मा.वि. बड़ली (221755)",
+            "code": "221755",
+            "name": "रा.उ.मा.वि. बड़ली",
+            "stype": "राजकीय",
+            "peeo": "PEEO BARLI",
+            "email": "gsssbarliajm@gmail.com",
+            "mobile": "9950985201"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. बड़ली (506830)",
+            "code": "506830",
+            "name": "रा.बा.उ.मा.वि. बड़ली",
+            "stype": "राजकीय",
+            "peeo": "PEEO BARLI",
+            "email": "pukhrajdev1977@gmail.com",
+            "mobile": "9667157047"
+          },
+          {
+            "label": "रा.उ.मा.वि. पीपलिया (485033)",
+            "code": "485033",
+            "name": "रा.उ.मा.वि. पीपलिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO BOOBKIYA",
+            "email": "balveerujjawal85@gmail.com",
+            "mobile": "9784793783"
+          },
+          {
+            "label": "रा.उ.मा.वि. चापानेरी (221758)",
+            "code": "221758",
+            "name": "रा.उ.मा.वि. चापानेरी",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHAPANERI",
+            "email": "gssschampaneri@gmail.com",
+            "mobile": "9462507510"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. चापानेरी (494626)",
+            "code": "494626",
+            "name": "रा.बा.उ.मा.वि. चापानेरी",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHAPANERI",
+            "email": "buntychopdar@gmail.com",
+            "mobile": "9602676785"
+          },
+          {
+            "label": "रा.उ.मा.वि. सेदरिया (488946)",
+            "code": "488946",
+            "name": "रा.उ.मा.वि. सेदरिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHHACHHUNDRA",
+            "email": "ritusharmaajm0145@gmail.com",
+            "mobile": "9829790044"
+          },
+          {
+            "label": "पीएम श्री रा.उ.मा.वि. देवलिया कलां (221754)",
+            "code": "221754",
+            "name": "पीएम श्री रा.उ.मा.वि. देवलिया कलां",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEOLIYA KALAN",
+            "email": "deoliakalan105@gmail.com",
+            "mobile": "9414343109"
+          },
+          {
+            "label": "रा.उ.मा.वि. धांतोल (221783)",
+            "code": "221783",
+            "name": "रा.उ.मा.वि. धांतोल",
+            "stype": "राजकीय",
+            "peeo": "PEEO DHANTOL",
+            "email": "gssdhantol2013@gmail.com",
+            "mobile": "9413695182"
+          },
+          {
+            "label": "पीएम श्री रा.उ.मा.वि. बगराई (485030)",
+            "code": "485030",
+            "name": "पीएम श्री रा.उ.मा.वि. बगराई",
+            "stype": "राजकीय",
+            "peeo": "PEEO GURHA KHURD",
+            "email": "pmshrigsssbagrai@gmail.com",
+            "mobile": "9929527319"
+          },
+          {
+            "label": "रा.उ.मा.वि. गुढ़ा खुर्द (221762)",
+            "code": "221762",
+            "name": "रा.उ.मा.वि. गुढ़ा खुर्द",
+            "stype": "राजकीय",
+            "peeo": "PEEO GURHA KHURD",
+            "email": "govt.ss.gudhakhurd.bhinai@gmail.com",
+            "mobile": "9414554344"
+          },
+          {
+            "label": "रा.उ.मा.वि. खेड़ी (221774)",
+            "code": "221774",
+            "name": "रा.उ.मा.वि. खेड़ी",
+            "stype": "राजकीय",
+            "peeo": "PEEO KARATI",
+            "email": "khedigss@gmail.com",
+            "mobile": "8107098772"
+          },
+          {
+            "label": "रा.उ.मा.वि. गनाहेड़ा (221760)",
+            "code": "221760",
+            "name": "रा.उ.मा.वि. गनाहेड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO LAMGARA",
+            "email": "gssganaherabhinai@gmail.com",
+            "mobile": "9461981723"
+          },
+          {
+            "label": "रा.उ.मा.वि. लामगरा (221759)",
+            "code": "221759",
+            "name": "रा.उ.मा.वि. लामगरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO LAMGARA",
+            "email": "gsslamgara@gmail.com",
+            "mobile": "9413134849"
+          },
+          {
+            "label": "रा.उ.मा.वि. नागोला (221772)",
+            "code": "221772",
+            "name": "रा.उ.मा.वि. नागोला",
+            "stype": "राजकीय",
+            "peeo": "PEEO NAGOLA",
+            "email": "gsssnagola79@gmail.com",
+            "mobile": "8955306674"
+          },
+          {
+            "label": "रा.उ.मा.वि. बडला (नागोला) (488781)",
+            "code": "488781",
+            "name": "रा.उ.मा.वि. बडला (नागोला)",
+            "stype": "राजकीय",
+            "peeo": "PEEO NAGOLA",
+            "email": "oprenusen@gmail.com",
+            "mobile": "9413682497"
+          },
+          {
+            "label": "रा.उ.मा.वि. कुरथल (221757)",
+            "code": "221757",
+            "name": "रा.उ.मा.वि. कुरथल",
+            "stype": "राजकीय",
+            "peeo": "PEEO NANDSI",
+            "email": "govtkurthalajm@gmail.com",
+            "mobile": "9829157423"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. नांदसी (410632)",
+            "code": "410632",
+            "name": "रा.बा.उ.मा.वि. नांदसी",
+            "stype": "राजकीय",
+            "peeo": "PEEO NANDSI",
+            "email": "Sureshmaan649@gmail.com",
+            "mobile": "7073800244"
+          },
+          {
+            "label": "रा.उ.मा.वि. पाडलिया (221766)",
+            "code": "221766",
+            "name": "रा.उ.मा.वि. पाडलिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO PADALIYA",
+            "email": "gsspadliya@gmail.com",
+            "mobile": "9549364023"
+          },
+          {
+            "label": "रा.उ.मा.वि. राममालिया (221785)",
+            "code": "221785",
+            "name": "रा.उ.मा.वि. राममालिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO RAMMALIA",
+            "email": "ghss.rammaliya@gmail.com",
+            "mobile": "9928328808"
+          },
+          {
+            "label": "रा.उ.मा.वि. राताकोट (221775)",
+            "code": "221775",
+            "name": "रा.उ.मा.वि. राताकोट",
+            "stype": "राजकीय",
+            "peeo": "PEEO RATAKOT",
+            "email": "gssratakot@gmail.com",
+            "mobile": "9887753471"
+          },
+          {
+            "label": "रा.उ.मा.वि. घणा (488897)",
+            "code": "488897",
+            "name": "रा.उ.मा.वि. घणा",
+            "stype": "राजकीय",
+            "peeo": "PEEO SOBRI",
+            "email": "gsssghana401@gmail.com",
+            "mobile": "9928994663"
+          },
+          {
+            "label": "कुचामन शिक्षण संस्थान, बांदनवाड़ा (P48759)",
+            "code": "P48759",
+            "name": "कुचामन शिक्षण संस्थान, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "kuchamanshikshansansthan@gmail.com",
+            "mobile": "7877235353"
+          },
+          {
+            "label": "सुमेर उच्च माध्यमिक विद्यालय, भिनाय (P16865)",
+            "code": "P16865",
+            "name": "सुमेर उच्च माध्यमिक विद्यालय, भिनाय",
+            "stype": "निजी",
+            "peeo": "PEEO BHINAY",
+            "email": "ssssbhinai@gmail.com",
+            "mobile": "8078661911"
+          }
+        ]
+      },
+      {
+        "signature": "10: गणित | 11: भूगोल | 12: अंग्रेजी साहित्य",
+        "classes": [
+          {
+            "class": "10",
+            "subjects": [
+              "गणित"
+            ]
+          },
+          {
+            "class": "11",
+            "subjects": [
+              "भूगोल"
+            ]
+          },
+          {
+            "class": "12",
+            "subjects": [
+              "अंग्रेजी साहित्य"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "गुरुकुल केसरी पब्लिक माध्यमिक विद्यालय, बांदनवाड़ा (P16099)",
+            "code": "P16099",
+            "name": "गुरुकुल केसरी पब्लिक माध्यमिक विद्यालय, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "",
+            "mobile": "9829395917"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "meta": {
+      "id": "05A",
+      "slot_key": "05-12-2026 | पारी 1",
+      "date": "05-12-2026",
+      "date_label": "05.12.2026 (शनिवार)",
+      "pari": "pari1",
+      "pari_label": "प्रथम पारी (Morning)"
+    },
+    "groups": [
+      {
+        "signature": "9: सूचना प्रौद्योगिकी की अवधारणा | 10: शारीरिक एवं स्वास्थ्य शिक्षा",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          },
+          {
+            "class": "10",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "महात्मा गांधी राजकीय विद्यालय, बांदनवाड़ा (221770)",
+            "code": "221770",
+            "name": "महात्मा गांधी राजकीय विद्यालय, बांदनवाड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO BANDANWARA",
+            "email": "ggssbandanwara@gmail.com",
+            "mobile": "9649149083"
+          },
+          {
+            "label": "रा.उ.मा.वि. बड़गांव (सूरखण्ड) (221764)",
+            "code": "221764",
+            "name": "रा.उ.मा.वि. बड़गांव (सूरखण्ड)",
+            "stype": "राजकीय",
+            "peeo": "PEEO BARGAON",
+            "email": "gahssbadgaon2015@gmail.com",
+            "mobile": "9001450275"
+          },
+          {
+            "label": "रा.उ.मा.वि. बड़ली (221755)",
+            "code": "221755",
+            "name": "रा.उ.मा.वि. बड़ली",
+            "stype": "राजकीय",
+            "peeo": "PEEO BARLI",
+            "email": "gsssbarliajm@gmail.com",
+            "mobile": "9950985201"
+          },
+          {
+            "label": "रा.उ.मा.वि. चापानेरी (221758)",
+            "code": "221758",
+            "name": "रा.उ.मा.वि. चापानेरी",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHAPANERI",
+            "email": "gssschampaneri@gmail.com",
+            "mobile": "9462507510"
+          },
+          {
+            "label": "रा.उ.मा.वि. रूपपुरा (410704)",
+            "code": "410704",
+            "name": "रा.उ.मा.वि. रूपपुरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEVPURA",
+            "email": "basurmamta238@gmail.com",
+            "mobile": "9413225666"
+          },
+          {
+            "label": "पीएम श्री रा.उ.मा.वि. बगराई (485030)",
+            "code": "485030",
+            "name": "पीएम श्री रा.उ.मा.वि. बगराई",
+            "stype": "राजकीय",
+            "peeo": "PEEO GURHA KHURD",
+            "email": "pmshrigsssbagrai@gmail.com",
+            "mobile": "9929527319"
+          },
+          {
+            "label": "रा.उ.मा.वि. खेड़ी (221774)",
+            "code": "221774",
+            "name": "रा.उ.मा.वि. खेड़ी",
+            "stype": "राजकीय",
+            "peeo": "PEEO KARATI",
+            "email": "khedigss@gmail.com",
+            "mobile": "8107098772"
+          },
+          {
+            "label": "रा.उ.मा.वि. लामगरा (221759)",
+            "code": "221759",
+            "name": "रा.उ.मा.वि. लामगरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO LAMGARA",
+            "email": "gsslamgara@gmail.com",
+            "mobile": "9413134849"
+          },
+          {
+            "label": "रा.उ.मा.वि. पाडलिया (221766)",
+            "code": "221766",
+            "name": "रा.उ.मा.वि. पाडलिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO PADALIYA",
+            "email": "gsspadliya@gmail.com",
+            "mobile": "9549364023"
+          },
+          {
+            "label": "टैगोर ग्लोबल स्कूल, एकलसिंघा (P55700)",
+            "code": "P55700",
+            "name": "टैगोर ग्लोबल स्कूल, एकलसिंघा",
+            "stype": "निजी",
+            "peeo": "PEEO EKALSEENGA",
+            "email": "ravishankarshamra@gmail.com",
+            "mobile": "9251300400"
+          },
+          {
+            "label": "द्रोणाचार्य माध्यमिक विद्यालय, भिनाय (P16968)",
+            "code": "P16968",
+            "name": "द्रोणाचार्य माध्यमिक विद्यालय, भिनाय",
+            "stype": "निजी",
+            "peeo": "PEEO BHINAY",
+            "email": "abmk654@gmail.com",
+            "mobile": "9252971704"
+          },
+          {
+            "label": "सन राइज कॉन्वेंट स्कूल, भिनाय (P19678)",
+            "code": "P19678",
+            "name": "सन राइज कॉन्वेंट स्कूल, भिनाय",
+            "stype": "निजी",
+            "peeo": "PEEO BHINAY",
+            "email": "",
+            "mobile": "9413202086"
+          },
+          {
+            "label": "सम्राट इंटरनेशनल स्कूल, बांदनवाड़ा (P16964)",
+            "code": "P16964",
+            "name": "सम्राट इंटरनेशनल स्कूल, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "samratschool2010@gmail.com",
+            "mobile": "9950000855"
+          },
+          {
+            "label": "सिद्धार्थ इंटरनेशनल स्कूल, बांदनवाड़ा (P19054)",
+            "code": "P19054",
+            "name": "सिद्धार्थ इंटरनेशनल स्कूल, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "narendrasenuep@gmail.com",
+            "mobile": "9784505003"
+          }
+        ]
+      },
+      {
+        "signature": "9: सूचना प्रौद्योगिकी की अवधारणा | 10: शारीरिक एवं स्वास्थ्य शिक्षा | 11: हिन्दी साहित्य, भौतिक विज्ञान | 12: कृषि विज्ञान",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          },
+          {
+            "class": "10",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          },
+          {
+            "class": "11",
+            "subjects": [
+              "हिन्दी साहित्य",
+              "भौतिक विज्ञान"
+            ]
+          },
+          {
+            "class": "12",
+            "subjects": [
+              "कृषि विज्ञान"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "रा.उ.मा.वि. बांदनवाड़ा (221769)",
+            "code": "221769",
+            "name": "रा.उ.मा.वि. बांदनवाड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO BANDANWARA",
+            "email": "gsssbandanwara3579@gmail.com",
+            "mobile": "9587293842"
+          },
+          {
+            "label": "गुरुकुल केसरी पब्लिक माध्यमिक विद्यालय, बांदनवाड़ा (P16099)",
+            "code": "P16099",
+            "name": "गुरुकुल केसरी पब्लिक माध्यमिक विद्यालय, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "",
+            "mobile": "9829395917"
+          }
+        ]
+      },
+      {
+        "signature": "9: सूचना प्रौद्योगिकी की अवधारणा | 10: शारीरिक एवं स्वास्थ्य शिक्षा | 11: हिन्दी साहित्य",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          },
+          {
+            "class": "10",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          },
+          {
+            "class": "11",
+            "subjects": [
+              "हिन्दी साहित्य"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "रा.उ.मा.वि. रेलवे कॉलोनी, बांदनवाड़ा (221771)",
+            "code": "221771",
+            "name": "रा.उ.मा.वि. रेलवे कॉलोनी, बांदनवाड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO BANDANWARA",
+            "email": "gssrcb@gmail.com",
+            "mobile": "8949599466"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. बड़ली (506830)",
+            "code": "506830",
+            "name": "रा.बा.उ.मा.वि. बड़ली",
+            "stype": "राजकीय",
+            "peeo": "PEEO BARLI",
+            "email": "pukhrajdev1977@gmail.com",
+            "mobile": "9667157047"
+          },
+          {
+            "label": "रा.उ.मा.वि. पीपलिया (485033)",
+            "code": "485033",
+            "name": "रा.उ.मा.वि. पीपलिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO BOOBKIYA",
+            "email": "balveerujjawal85@gmail.com",
+            "mobile": "9784793783"
+          },
+          {
+            "label": "रा.उ.मा.वि. बूबकिया (221763)",
+            "code": "221763",
+            "name": "रा.उ.मा.वि. बूबकिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO BOOBKIYA",
+            "email": "gssboobkiya@gmail.com",
+            "mobile": "9252068645"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. चापानेरी (494626)",
+            "code": "494626",
+            "name": "रा.बा.उ.मा.वि. चापानेरी",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHAPANERI",
+            "email": "buntychopdar@gmail.com",
+            "mobile": "9602676785"
+          },
+          {
+            "label": "रा.उ.मा.वि. छछून्दरा (221787)",
+            "code": "221787",
+            "name": "रा.उ.मा.वि. छछून्दरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHHACHHUNDRA",
+            "email": "gsschhachhundrabhinai@gmail.com",
+            "mobile": "9413781124"
+          },
+          {
+            "label": "रा.उ.मा.वि. देवरिया (488941)",
+            "code": "488941",
+            "name": "रा.उ.मा.वि. देवरिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEVPURA",
+            "email": "gsssdevriya@gmail.com",
+            "mobile": "9414550658"
+          },
+          {
+            "label": "रा.उ.मा.वि. धांतोल (221783)",
+            "code": "221783",
+            "name": "रा.उ.मा.वि. धांतोल",
+            "stype": "राजकीय",
+            "peeo": "PEEO DHANTOL",
+            "email": "gssdhantol2013@gmail.com",
+            "mobile": "9413695182"
+          },
+          {
+            "label": "रा.उ.मा.वि. एकलसिंघा (221786)",
+            "code": "221786",
+            "name": "रा.उ.मा.वि. एकलसिंघा",
+            "stype": "राजकीय",
+            "peeo": "PEEO EKALSEENGA",
+            "email": "gsssekalsingha2014@gmail.com",
+            "mobile": "7728052397"
+          },
+          {
+            "label": "रा.उ.मा.वि. गुढ़ा खुर्द (221762)",
+            "code": "221762",
+            "name": "रा.उ.मा.वि. गुढ़ा खुर्द",
+            "stype": "राजकीय",
+            "peeo": "PEEO GURHA KHURD",
+            "email": "govt.ss.gudhakhurd.bhinai@gmail.com",
+            "mobile": "9414554344"
+          },
+          {
+            "label": "रा.उ.मा.वि. कनाई कलां (221765)",
+            "code": "221765",
+            "name": "रा.उ.मा.वि. कनाई कलां",
+            "stype": "राजकीय",
+            "peeo": "PEEO KANAI KALAN",
+            "email": "kanaikalaschool@gmail.com",
+            "mobile": "9166233899"
+          },
+          {
+            "label": "रा.उ.मा.वि. निमेड़ा (401778)",
+            "code": "401778",
+            "name": "रा.उ.मा.वि. निमेड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO KANAI KALAN",
+            "email": "dc276954@gmail.com",
+            "mobile": "9461249418"
+          },
+          {
+            "label": "रा.उ.मा.वि. करांटी (221773)",
+            "code": "221773",
+            "name": "रा.उ.मा.वि. करांटी",
+            "stype": "राजकीय",
+            "peeo": "PEEO KARATI",
+            "email": "karantigsss@gmail.com",
+            "mobile": "9950736300"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. खेड़ी (488791)",
+            "code": "488791",
+            "name": "रा.बा.उ.मा.वि. खेड़ी",
+            "stype": "राजकीय",
+            "peeo": "PEEO KARATI",
+            "email": "meetakshara.bhati@gmail.com",
+            "mobile": "8094606900"
+          },
+          {
+            "label": "रा.उ.मा.वि. कैरोट (जेतपुरा) (221767)",
+            "code": "221767",
+            "name": "रा.उ.मा.वि. कैरोट (जेतपुरा)",
+            "stype": "राजकीय",
+            "peeo": "PEEO KEROT",
+            "email": "principalkairot@gmail.com",
+            "mobile": "9929526324"
+          },
+          {
+            "label": "रा.उ.मा.वि. जेतपुरा (221768)",
+            "code": "221768",
+            "name": "रा.उ.मा.वि. जेतपुरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO KEROT",
+            "email": "govt.sec.school.jetpura@gmail.com",
+            "mobile": "9414942132"
+          },
+          {
+            "label": "रा.उ.मा.वि. कुम्हारिया (221777)",
+            "code": "221777",
+            "name": "रा.उ.मा.वि. कुम्हारिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO KUMHARIYA",
+            "email": "Gssskumhariya108@gmail.com",
+            "mobile": "9460690289"
+          },
+          {
+            "label": "रा.उ.मा.वि. गनाहेड़ा (221760)",
+            "code": "221760",
+            "name": "रा.उ.मा.वि. गनाहेड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO LAMGARA",
+            "email": "gssganaherabhinai@gmail.com",
+            "mobile": "9461981723"
+          },
+          {
+            "label": "रा.उ.मा.वि. निमेड़ा (221761)",
+            "code": "221761",
+            "name": "रा.उ.मा.वि. निमेड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO LAMGARA",
+            "email": "gssnimeda15815@gmail.com",
+            "mobile": "9462905104"
+          },
+          {
+            "label": "रा.उ.मा.वि. बडला (नागोला) (488781)",
+            "code": "488781",
+            "name": "रा.उ.मा.वि. बडला (नागोला)",
+            "stype": "राजकीय",
+            "peeo": "PEEO NAGOLA",
+            "email": "oprenusen@gmail.com",
+            "mobile": "9413682497"
+          },
+          {
+            "label": "रा.उ.मा.वि. कुरथल (221757)",
+            "code": "221757",
+            "name": "रा.उ.मा.वि. कुरथल",
+            "stype": "राजकीय",
+            "peeo": "PEEO NANDSI",
+            "email": "govtkurthalajm@gmail.com",
+            "mobile": "9829157423"
+          },
+          {
+            "label": "रा.उ.मा.वि. नांदसी (221756)",
+            "code": "221756",
+            "name": "रा.उ.मा.वि. नांदसी",
+            "stype": "राजकीय",
+            "peeo": "PEEO NANDSI",
+            "email": "pgsssnandsi@gmail.com",
+            "mobile": "9001637473"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. नांदसी (410632)",
+            "code": "410632",
+            "name": "रा.बा.उ.मा.वि. नांदसी",
+            "stype": "राजकीय",
+            "peeo": "PEEO NANDSI",
+            "email": "Sureshmaan649@gmail.com",
+            "mobile": "7073800244"
+          },
+          {
+            "label": "रा.उ.मा.वि. पाडंगा (221788)",
+            "code": "221788",
+            "name": "रा.उ.मा.वि. पाडंगा",
+            "stype": "राजकीय",
+            "peeo": "PEEO PADANGA",
+            "email": "gssspadanga@gmail.com",
+            "mobile": "7877090975"
+          },
+          {
+            "label": "रा.उ.मा.वि. राममालिया (221785)",
+            "code": "221785",
+            "name": "रा.उ.मा.वि. राममालिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO RAMMALIA",
+            "email": "ghss.rammaliya@gmail.com",
+            "mobile": "9928328808"
+          },
+          {
+            "label": "रा.उ.मा.वि. हीरापुरा (221784)",
+            "code": "221784",
+            "name": "रा.उ.मा.वि. हीरापुरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO RAMMALIA",
+            "email": "gssheerapura15695@gmail.com",
+            "mobile": "9829219564"
+          },
+          {
+            "label": "रा.उ.मा.वि. राताकोट (221775)",
+            "code": "221775",
+            "name": "रा.उ.मा.वि. राताकोट",
+            "stype": "राजकीय",
+            "peeo": "PEEO RATAKOT",
+            "email": "gssratakot@gmail.com",
+            "mobile": "9887753471"
+          },
+          {
+            "label": "रा.उ.मा.वि. सिंगावल (221781)",
+            "code": "221781",
+            "name": "रा.उ.मा.वि. सिंगावल",
+            "stype": "राजकीय",
+            "peeo": "PEEO SINGAWAL",
+            "email": "singawalschool1234@gmail.com",
+            "mobile": "8290911983"
+          },
+          {
+            "label": "रा.उ.मा.वि. घणा (488897)",
+            "code": "488897",
+            "name": "रा.उ.मा.वि. घणा",
+            "stype": "राजकीय",
+            "peeo": "PEEO SOBRI",
+            "email": "gsssghana401@gmail.com",
+            "mobile": "9928994663"
+          },
+          {
+            "label": "रा.उ.मा.वि. सोबड़ी (221782)",
+            "code": "221782",
+            "name": "रा.उ.मा.वि. सोबड़ी",
+            "stype": "राजकीय",
+            "peeo": "PEEO SOBRI",
+            "email": "gsssobri@gmail.com",
+            "mobile": "9829487158"
+          },
+          {
+            "label": "सुमेर उच्च माध्यमिक विद्यालय, भिनाय (P16865)",
+            "code": "P16865",
+            "name": "सुमेर उच्च माध्यमिक विद्यालय, भिनाय",
+            "stype": "निजी",
+            "peeo": "PEEO BHINAY",
+            "email": "ssssbhinai@gmail.com",
+            "mobile": "8078661911"
+          }
+        ]
+      },
+      {
+        "signature": "9: सूचना प्रौद्योगिकी की अवधारणा | 10: शारीरिक एवं स्वास्थ्य शिक्षा | 11: हिन्दी साहित्य, भौतिक विज्ञान",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          },
+          {
+            "class": "10",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          },
+          {
+            "class": "11",
+            "subjects": [
+              "हिन्दी साहित्य",
+              "भौतिक विज्ञान"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "महात्मा गांधी राजकीय विद्यालय, भिनाय (221778)",
+            "code": "221778",
+            "name": "महात्मा गांधी राजकीय विद्यालय, भिनाय",
+            "stype": "राजकीय",
+            "peeo": "PEEO BHINAY",
+            "email": "ggirlshrsecbhinai@gmail.com",
+            "mobile": "9468855086"
+          },
+          {
+            "label": "कुचामन शिक्षण संस्थान, बांदनवाड़ा (P48759)",
+            "code": "P48759",
+            "name": "कुचामन शिक्षण संस्थान, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "kuchamanshikshansansthan@gmail.com",
+            "mobile": "7877235353"
+          }
+        ]
+      },
+      {
+        "signature": "9: सूचना प्रौद्योगिकी की अवधारणा | 10: शारीरिक एवं स्वास्थ्य शिक्षा | 11: हिन्दी साहित्य, उर्दू साहित्य, लेखाशास्त्र, भौतिक विज्ञान | 12: संस्कृत साहित्य, कृषि विज्ञान",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          },
+          {
+            "class": "10",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          },
+          {
+            "class": "11",
+            "subjects": [
+              "हिन्दी साहित्य",
+              "उर्दू साहित्य",
+              "लेखाशास्त्र",
+              "भौतिक विज्ञान"
+            ]
+          },
+          {
+            "class": "12",
+            "subjects": [
+              "संस्कृत साहित्य",
+              "कृषि विज्ञान"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "रा.उ.मा.वि. भिनाय (221780)",
+            "code": "221780",
+            "name": "रा.उ.मा.वि. भिनाय",
+            "stype": "राजकीय",
+            "peeo": "PEEO BHINAY",
+            "email": "principalbhinai123@gmail.com",
+            "mobile": "9549240545"
+          }
+        ]
+      },
+      {
+        "signature": "9: सूचना प्रौद्योगिकी की अवधारणा | 10: शारीरिक एवं स्वास्थ्य शिक्षा | 12: संस्कृत साहित्य",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          },
+          {
+            "class": "10",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          },
+          {
+            "class": "12",
+            "subjects": [
+              "संस्कृत साहित्य"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "रा.उ.मा.वि. सेदरिया (488946)",
+            "code": "488946",
+            "name": "रा.उ.मा.वि. सेदरिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHHACHHUNDRA",
+            "email": "ritusharmaajm0145@gmail.com",
+            "mobile": "9829790044"
+          }
+        ]
+      },
+      {
+        "signature": "9: सूचना प्रौद्योगिकी की अवधारणा | 10: शारीरिक एवं स्वास्थ्य शिक्षा | 11: भौतिक विज्ञान",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          },
+          {
+            "class": "10",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          },
+          {
+            "class": "11",
+            "subjects": [
+              "भौतिक विज्ञान"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "पीएम श्री रा.उ.मा.वि. देवलिया कलां (221754)",
+            "code": "221754",
+            "name": "पीएम श्री रा.उ.मा.वि. देवलिया कलां",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEOLIYA KALAN",
+            "email": "deoliakalan105@gmail.com",
+            "mobile": "9414343109"
+          },
+          {
+            "label": "महात्मा गांधी राजकीय विद्यालय, देवलिया कलां (221753)",
+            "code": "221753",
+            "name": "महात्मा गांधी राजकीय विद्यालय, देवलिया कलां",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEOLIYA KALAN",
+            "email": "gssdevliyakala@gmail.com",
+            "mobile": "9829835751"
+          },
+          {
+            "label": "रा.उ.मा.वि. नागोला (221772)",
+            "code": "221772",
+            "name": "रा.उ.मा.वि. नागोला",
+            "stype": "राजकीय",
+            "peeo": "PEEO NAGOLA",
+            "email": "gsssnagola79@gmail.com",
+            "mobile": "8955306674"
+          }
+        ]
+      },
+      {
+        "signature": "9: सूचना प्रौद्योगिकी की अवधारणा",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "रा.उ.मा.वि. झीपिया (221776)",
+            "code": "221776",
+            "name": "रा.उ.मा.वि. झीपिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO RATAKOT",
+            "email": "gssjhipia@gmail.com",
+            "mobile": "9468751626"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "meta": {
+      "id": "05B",
+      "slot_key": "05-12-2026 | पारी 2",
+      "date": "05-12-2026",
+      "date_label": "05.12.2026 (शनिवार)",
+      "pari": "pari2",
+      "pari_label": "द्वितीय पारी (Afternoon)"
+    },
+    "groups": [
+      {
+        "signature": "9: शारीरिक एवं स्वास्थ्य शिक्षा | 10: सूचना प्रौद्योगिकी की अवधारणा",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          },
+          {
+            "class": "10",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "महात्मा गांधी राजकीय विद्यालय, बांदनवाड़ा (221770)",
+            "code": "221770",
+            "name": "महात्मा गांधी राजकीय विद्यालय, बांदनवाड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO BANDANWARA",
+            "email": "ggssbandanwara@gmail.com",
+            "mobile": "9649149083"
+          },
+          {
+            "label": "रा.उ.मा.वि. बड़गांव (सूरखण्ड) (221764)",
+            "code": "221764",
+            "name": "रा.उ.मा.वि. बड़गांव (सूरखण्ड)",
+            "stype": "राजकीय",
+            "peeo": "PEEO BARGAON",
+            "email": "gahssbadgaon2015@gmail.com",
+            "mobile": "9001450275"
+          },
+          {
+            "label": "रा.उ.मा.वि. बड़ली (221755)",
+            "code": "221755",
+            "name": "रा.उ.मा.वि. बड़ली",
+            "stype": "राजकीय",
+            "peeo": "PEEO BARLI",
+            "email": "gsssbarliajm@gmail.com",
+            "mobile": "9950985201"
+          },
+          {
+            "label": "रा.उ.मा.वि. चापानेरी (221758)",
+            "code": "221758",
+            "name": "रा.उ.मा.वि. चापानेरी",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHAPANERI",
+            "email": "gssschampaneri@gmail.com",
+            "mobile": "9462507510"
+          },
+          {
+            "label": "रा.उ.मा.वि. रूपपुरा (410704)",
+            "code": "410704",
+            "name": "रा.उ.मा.वि. रूपपुरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEVPURA",
+            "email": "basurmamta238@gmail.com",
+            "mobile": "9413225666"
+          },
+          {
+            "label": "पीएम श्री रा.उ.मा.वि. बगराई (485030)",
+            "code": "485030",
+            "name": "पीएम श्री रा.उ.मा.वि. बगराई",
+            "stype": "राजकीय",
+            "peeo": "PEEO GURHA KHURD",
+            "email": "pmshrigsssbagrai@gmail.com",
+            "mobile": "9929527319"
+          },
+          {
+            "label": "रा.उ.मा.वि. खेड़ी (221774)",
+            "code": "221774",
+            "name": "रा.उ.मा.वि. खेड़ी",
+            "stype": "राजकीय",
+            "peeo": "PEEO KARATI",
+            "email": "khedigss@gmail.com",
+            "mobile": "8107098772"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. खेड़ी (488791)",
+            "code": "488791",
+            "name": "रा.बा.उ.मा.वि. खेड़ी",
+            "stype": "राजकीय",
+            "peeo": "PEEO KARATI",
+            "email": "meetakshara.bhati@gmail.com",
+            "mobile": "8094606900"
+          },
+          {
+            "label": "रा.उ.मा.वि. लामगरा (221759)",
+            "code": "221759",
+            "name": "रा.उ.मा.वि. लामगरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO LAMGARA",
+            "email": "gsslamgara@gmail.com",
+            "mobile": "9413134849"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. नांदसी (410632)",
+            "code": "410632",
+            "name": "रा.बा.उ.मा.वि. नांदसी",
+            "stype": "राजकीय",
+            "peeo": "PEEO NANDSI",
+            "email": "Sureshmaan649@gmail.com",
+            "mobile": "7073800244"
+          },
+          {
+            "label": "रा.उ.मा.वि. पाडलिया (221766)",
+            "code": "221766",
+            "name": "रा.उ.मा.वि. पाडलिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO PADALIYA",
+            "email": "gsspadliya@gmail.com",
+            "mobile": "9549364023"
+          },
+          {
+            "label": "टैगोर ग्लोबल स्कूल, एकलसिंघा (P55700)",
+            "code": "P55700",
+            "name": "टैगोर ग्लोबल स्कूल, एकलसिंघा",
+            "stype": "निजी",
+            "peeo": "PEEO EKALSEENGA",
+            "email": "ravishankarshamra@gmail.com",
+            "mobile": "9251300400"
+          },
+          {
+            "label": "द्रोणाचार्य माध्यमिक विद्यालय, भिनाय (P16968)",
+            "code": "P16968",
+            "name": "द्रोणाचार्य माध्यमिक विद्यालय, भिनाय",
+            "stype": "निजी",
+            "peeo": "PEEO BHINAY",
+            "email": "abmk654@gmail.com",
+            "mobile": "9252971704"
+          },
+          {
+            "label": "सन राइज कॉन्वेंट स्कूल, भिनाय (P19678)",
+            "code": "P19678",
+            "name": "सन राइज कॉन्वेंट स्कूल, भिनाय",
+            "stype": "निजी",
+            "peeo": "PEEO BHINAY",
+            "email": "",
+            "mobile": "9413202086"
+          },
+          {
+            "label": "सम्राट इंटरनेशनल स्कूल, बांदनवाड़ा (P16964)",
+            "code": "P16964",
+            "name": "सम्राट इंटरनेशनल स्कूल, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "samratschool2010@gmail.com",
+            "mobile": "9950000855"
+          },
+          {
+            "label": "सिद्धार्थ इंटरनेशनल स्कूल, बांदनवाड़ा (P19054)",
+            "code": "P19054",
+            "name": "सिद्धार्थ इंटरनेशनल स्कूल, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "narendrasenuep@gmail.com",
+            "mobile": "9784505003"
+          }
+        ]
+      },
+      {
+        "signature": "9: शारीरिक एवं स्वास्थ्य शिक्षा | 10: सूचना प्रौद्योगिकी की अवधारणा | 11: कृषि विज्ञान | 12: हिन्दी साहित्य, भौतिक विज्ञान",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          },
+          {
+            "class": "10",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          },
+          {
+            "class": "11",
+            "subjects": [
+              "कृषि विज्ञान"
+            ]
+          },
+          {
+            "class": "12",
+            "subjects": [
+              "हिन्दी साहित्य",
+              "भौतिक विज्ञान"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "रा.उ.मा.वि. बांदनवाड़ा (221769)",
+            "code": "221769",
+            "name": "रा.उ.मा.वि. बांदनवाड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO BANDANWARA",
+            "email": "gsssbandanwara3579@gmail.com",
+            "mobile": "9587293842"
+          },
+          {
+            "label": "गुरुकुल केसरी पब्लिक माध्यमिक विद्यालय, बांदनवाड़ा (P16099)",
+            "code": "P16099",
+            "name": "गुरुकुल केसरी पब्लिक माध्यमिक विद्यालय, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "",
+            "mobile": "9829395917"
+          }
+        ]
+      },
+      {
+        "signature": "9: शारीरिक एवं स्वास्थ्य शिक्षा | 10: सूचना प्रौद्योगिकी की अवधारणा | 12: हिन्दी साहित्य",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          },
+          {
+            "class": "10",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          },
+          {
+            "class": "12",
+            "subjects": [
+              "हिन्दी साहित्य"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "रा.उ.मा.वि. रेलवे कॉलोनी, बांदनवाड़ा (221771)",
+            "code": "221771",
+            "name": "रा.उ.मा.वि. रेलवे कॉलोनी, बांदनवाड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO BANDANWARA",
+            "email": "gssrcb@gmail.com",
+            "mobile": "8949599466"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. बड़ली (506830)",
+            "code": "506830",
+            "name": "रा.बा.उ.मा.वि. बड़ली",
+            "stype": "राजकीय",
+            "peeo": "PEEO BARLI",
+            "email": "pukhrajdev1977@gmail.com",
+            "mobile": "9667157047"
+          },
+          {
+            "label": "रा.उ.मा.वि. पीपलिया (485033)",
+            "code": "485033",
+            "name": "रा.उ.मा.वि. पीपलिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO BOOBKIYA",
+            "email": "balveerujjawal85@gmail.com",
+            "mobile": "9784793783"
+          },
+          {
+            "label": "रा.उ.मा.वि. बूबकिया (221763)",
+            "code": "221763",
+            "name": "रा.उ.मा.वि. बूबकिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO BOOBKIYA",
+            "email": "gssboobkiya@gmail.com",
+            "mobile": "9252068645"
+          },
+          {
+            "label": "रा.बा.उ.मा.वि. चापानेरी (494626)",
+            "code": "494626",
+            "name": "रा.बा.उ.मा.वि. चापानेरी",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHAPANERI",
+            "email": "buntychopdar@gmail.com",
+            "mobile": "9602676785"
+          },
+          {
+            "label": "रा.उ.मा.वि. छछून्दरा (221787)",
+            "code": "221787",
+            "name": "रा.उ.मा.वि. छछून्दरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHHACHHUNDRA",
+            "email": "gsschhachhundrabhinai@gmail.com",
+            "mobile": "9413781124"
+          },
+          {
+            "label": "रा.उ.मा.वि. देवरिया (488941)",
+            "code": "488941",
+            "name": "रा.उ.मा.वि. देवरिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEVPURA",
+            "email": "gsssdevriya@gmail.com",
+            "mobile": "9414550658"
+          },
+          {
+            "label": "रा.उ.मा.वि. धांतोल (221783)",
+            "code": "221783",
+            "name": "रा.उ.मा.वि. धांतोल",
+            "stype": "राजकीय",
+            "peeo": "PEEO DHANTOL",
+            "email": "gssdhantol2013@gmail.com",
+            "mobile": "9413695182"
+          },
+          {
+            "label": "रा.उ.मा.वि. एकलसिंघा (221786)",
+            "code": "221786",
+            "name": "रा.उ.मा.वि. एकलसिंघा",
+            "stype": "राजकीय",
+            "peeo": "PEEO EKALSEENGA",
+            "email": "gsssekalsingha2014@gmail.com",
+            "mobile": "7728052397"
+          },
+          {
+            "label": "रा.उ.मा.वि. गुढ़ा खुर्द (221762)",
+            "code": "221762",
+            "name": "रा.उ.मा.वि. गुढ़ा खुर्द",
+            "stype": "राजकीय",
+            "peeo": "PEEO GURHA KHURD",
+            "email": "govt.ss.gudhakhurd.bhinai@gmail.com",
+            "mobile": "9414554344"
+          },
+          {
+            "label": "रा.उ.मा.वि. कनाई कलां (221765)",
+            "code": "221765",
+            "name": "रा.उ.मा.वि. कनाई कलां",
+            "stype": "राजकीय",
+            "peeo": "PEEO KANAI KALAN",
+            "email": "kanaikalaschool@gmail.com",
+            "mobile": "9166233899"
+          },
+          {
+            "label": "रा.उ.मा.वि. निमेड़ा (401778)",
+            "code": "401778",
+            "name": "रा.उ.मा.वि. निमेड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO KANAI KALAN",
+            "email": "dc276954@gmail.com",
+            "mobile": "9461249418"
+          },
+          {
+            "label": "रा.उ.मा.वि. करांटी (221773)",
+            "code": "221773",
+            "name": "रा.उ.मा.वि. करांटी",
+            "stype": "राजकीय",
+            "peeo": "PEEO KARATI",
+            "email": "karantigsss@gmail.com",
+            "mobile": "9950736300"
+          },
+          {
+            "label": "रा.उ.मा.वि. कैरोट (जेतपुरा) (221767)",
+            "code": "221767",
+            "name": "रा.उ.मा.वि. कैरोट (जेतपुरा)",
+            "stype": "राजकीय",
+            "peeo": "PEEO KEROT",
+            "email": "principalkairot@gmail.com",
+            "mobile": "9929526324"
+          },
+          {
+            "label": "रा.उ.मा.वि. जेतपुरा (221768)",
+            "code": "221768",
+            "name": "रा.उ.मा.वि. जेतपुरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO KEROT",
+            "email": "govt.sec.school.jetpura@gmail.com",
+            "mobile": "9414942132"
+          },
+          {
+            "label": "रा.उ.मा.वि. कुम्हारिया (221777)",
+            "code": "221777",
+            "name": "रा.उ.मा.वि. कुम्हारिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO KUMHARIYA",
+            "email": "Gssskumhariya108@gmail.com",
+            "mobile": "9460690289"
+          },
+          {
+            "label": "रा.उ.मा.वि. गनाहेड़ा (221760)",
+            "code": "221760",
+            "name": "रा.उ.मा.वि. गनाहेड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO LAMGARA",
+            "email": "gssganaherabhinai@gmail.com",
+            "mobile": "9461981723"
+          },
+          {
+            "label": "रा.उ.मा.वि. निमेड़ा (221761)",
+            "code": "221761",
+            "name": "रा.उ.मा.वि. निमेड़ा",
+            "stype": "राजकीय",
+            "peeo": "PEEO LAMGARA",
+            "email": "gssnimeda15815@gmail.com",
+            "mobile": "9462905104"
+          },
+          {
+            "label": "रा.उ.मा.वि. बडला (नागोला) (488781)",
+            "code": "488781",
+            "name": "रा.उ.मा.वि. बडला (नागोला)",
+            "stype": "राजकीय",
+            "peeo": "PEEO NAGOLA",
+            "email": "oprenusen@gmail.com",
+            "mobile": "9413682497"
+          },
+          {
+            "label": "रा.उ.मा.वि. कुरथल (221757)",
+            "code": "221757",
+            "name": "रा.उ.मा.वि. कुरथल",
+            "stype": "राजकीय",
+            "peeo": "PEEO NANDSI",
+            "email": "govtkurthalajm@gmail.com",
+            "mobile": "9829157423"
+          },
+          {
+            "label": "रा.उ.मा.वि. नांदसी (221756)",
+            "code": "221756",
+            "name": "रा.उ.मा.वि. नांदसी",
+            "stype": "राजकीय",
+            "peeo": "PEEO NANDSI",
+            "email": "pgsssnandsi@gmail.com",
+            "mobile": "9001637473"
+          },
+          {
+            "label": "रा.उ.मा.वि. पाडंगा (221788)",
+            "code": "221788",
+            "name": "रा.उ.मा.वि. पाडंगा",
+            "stype": "राजकीय",
+            "peeo": "PEEO PADANGA",
+            "email": "gssspadanga@gmail.com",
+            "mobile": "7877090975"
+          },
+          {
+            "label": "रा.उ.मा.वि. राममालिया (221785)",
+            "code": "221785",
+            "name": "रा.उ.मा.वि. राममालिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO RAMMALIA",
+            "email": "ghss.rammaliya@gmail.com",
+            "mobile": "9928328808"
+          },
+          {
+            "label": "रा.उ.मा.वि. हीरापुरा (221784)",
+            "code": "221784",
+            "name": "रा.उ.मा.वि. हीरापुरा",
+            "stype": "राजकीय",
+            "peeo": "PEEO RAMMALIA",
+            "email": "gssheerapura15695@gmail.com",
+            "mobile": "9829219564"
+          },
+          {
+            "label": "रा.उ.मा.वि. राताकोट (221775)",
+            "code": "221775",
+            "name": "रा.उ.मा.वि. राताकोट",
+            "stype": "राजकीय",
+            "peeo": "PEEO RATAKOT",
+            "email": "gssratakot@gmail.com",
+            "mobile": "9887753471"
+          },
+          {
+            "label": "रा.उ.मा.वि. सिंगावल (221781)",
+            "code": "221781",
+            "name": "रा.उ.मा.वि. सिंगावल",
+            "stype": "राजकीय",
+            "peeo": "PEEO SINGAWAL",
+            "email": "singawalschool1234@gmail.com",
+            "mobile": "8290911983"
+          },
+          {
+            "label": "रा.उ.मा.वि. घणा (488897)",
+            "code": "488897",
+            "name": "रा.उ.मा.वि. घणा",
+            "stype": "राजकीय",
+            "peeo": "PEEO SOBRI",
+            "email": "gsssghana401@gmail.com",
+            "mobile": "9928994663"
+          },
+          {
+            "label": "रा.उ.मा.वि. सोबड़ी (221782)",
+            "code": "221782",
+            "name": "रा.उ.मा.वि. सोबड़ी",
+            "stype": "राजकीय",
+            "peeo": "PEEO SOBRI",
+            "email": "gsssobri@gmail.com",
+            "mobile": "9829487158"
+          }
+        ]
+      },
+      {
+        "signature": "9: शारीरिक एवं स्वास्थ्य शिक्षा | 10: सूचना प्रौद्योगिकी की अवधारणा | 12: हिन्दी साहित्य, भौतिक विज्ञान",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          },
+          {
+            "class": "10",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          },
+          {
+            "class": "12",
+            "subjects": [
+              "हिन्दी साहित्य",
+              "भौतिक विज्ञान"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "महात्मा गांधी राजकीय विद्यालय, भिनाय (221778)",
+            "code": "221778",
+            "name": "महात्मा गांधी राजकीय विद्यालय, भिनाय",
+            "stype": "राजकीय",
+            "peeo": "PEEO BHINAY",
+            "email": "ggirlshrsecbhinai@gmail.com",
+            "mobile": "9468855086"
+          },
+          {
+            "label": "कुचामन शिक्षण संस्थान, बांदनवाड़ा (P48759)",
+            "code": "P48759",
+            "name": "कुचामन शिक्षण संस्थान, बांदनवाड़ा",
+            "stype": "निजी",
+            "peeo": "PEEO BANDANWARA",
+            "email": "kuchamanshikshansansthan@gmail.com",
+            "mobile": "7877235353"
+          }
+        ]
+      },
+      {
+        "signature": "9: शारीरिक एवं स्वास्थ्य शिक्षा | 10: सूचना प्रौद्योगिकी की अवधारणा | 11: संस्कृत साहित्य, कृषि विज्ञान | 12: हिन्दी साहित्य, उर्दू साहित्य, लेखाशास्त्र, भौतिक विज्ञान",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          },
+          {
+            "class": "10",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          },
+          {
+            "class": "11",
+            "subjects": [
+              "संस्कृत साहित्य",
+              "कृषि विज्ञान"
+            ]
+          },
+          {
+            "class": "12",
+            "subjects": [
+              "हिन्दी साहित्य",
+              "उर्दू साहित्य",
+              "लेखाशास्त्र",
+              "भौतिक विज्ञान"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "रा.उ.मा.वि. भिनाय (221780)",
+            "code": "221780",
+            "name": "रा.उ.मा.वि. भिनाय",
+            "stype": "राजकीय",
+            "peeo": "PEEO BHINAY",
+            "email": "principalbhinai123@gmail.com",
+            "mobile": "9549240545"
+          }
+        ]
+      },
+      {
+        "signature": "9: शारीरिक एवं स्वास्थ्य शिक्षा | 10: सूचना प्रौद्योगिकी की अवधारणा | 11: संस्कृत साहित्य",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          },
+          {
+            "class": "10",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          },
+          {
+            "class": "11",
+            "subjects": [
+              "संस्कृत साहित्य"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "रा.उ.मा.वि. सेदरिया (488946)",
+            "code": "488946",
+            "name": "रा.उ.मा.वि. सेदरिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO CHHACHHUNDRA",
+            "email": "ritusharmaajm0145@gmail.com",
+            "mobile": "9829790044"
+          }
+        ]
+      },
+      {
+        "signature": "9: शारीरिक एवं स्वास्थ्य शिक्षा | 10: सूचना प्रौद्योगिकी की अवधारणा | 12: भौतिक विज्ञान",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          },
+          {
+            "class": "10",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          },
+          {
+            "class": "12",
+            "subjects": [
+              "भौतिक विज्ञान"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "पीएम श्री रा.उ.मा.वि. देवलिया कलां (221754)",
+            "code": "221754",
+            "name": "पीएम श्री रा.उ.मा.वि. देवलिया कलां",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEOLIYA KALAN",
+            "email": "deoliakalan105@gmail.com",
+            "mobile": "9414343109"
+          },
+          {
+            "label": "महात्मा गांधी राजकीय विद्यालय, देवलिया कलां (221753)",
+            "code": "221753",
+            "name": "महात्मा गांधी राजकीय विद्यालय, देवलिया कलां",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEOLIYA KALAN",
+            "email": "gssdevliyakala@gmail.com",
+            "mobile": "9829835751"
+          },
+          {
+            "label": "रा.उ.मा.वि. नागोला (221772)",
+            "code": "221772",
+            "name": "रा.उ.मा.वि. नागोला",
+            "stype": "राजकीय",
+            "peeo": "PEEO NAGOLA",
+            "email": "gsssnagola79@gmail.com",
+            "mobile": "8955306674"
+          }
+        ]
+      },
+      {
+        "signature": "9: शारीरिक एवं स्वास्थ्य शिक्षा",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "रा.उ.मा.वि. झीपिया (221776)",
+            "code": "221776",
+            "name": "रा.उ.मा.वि. झीपिया",
+            "stype": "राजकीय",
+            "peeo": "PEEO RATAKOT",
+            "email": "gssjhipia@gmail.com",
+            "mobile": "9468751626"
+          }
+        ]
+      },
+      {
+        "signature": "9: शारीरिक एवं स्वास्थ्य शिक्षा | 10: सूचना प्रौद्योगिकी की अवधारणा | 12: हिन्दी साहित्य, उर्दू साहित्य",
+        "classes": [
+          {
+            "class": "9",
+            "subjects": [
+              "शारीरिक एवं स्वास्थ्य शिक्षा"
+            ]
+          },
+          {
+            "class": "10",
+            "subjects": [
+              "सूचना प्रौद्योगिकी की अवधारणा"
+            ]
+          },
+          {
+            "class": "12",
+            "subjects": [
+              "हिन्दी साहित्य",
+              "उर्दू साहित्य"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "सुमेर उच्च माध्यमिक विद्यालय, भिनाय (P16865)",
+            "code": "P16865",
+            "name": "सुमेर उच्च माध्यमिक विद्यालय, भिनाय",
+            "stype": "निजी",
+            "peeo": "PEEO BHINAY",
+            "email": "ssssbhinai@gmail.com",
+            "mobile": "8078661911"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "meta": {
+      "id": "07A",
+      "slot_key": "07-12-2026 | पारी 1",
+      "date": "07-12-2026",
+      "date_label": "07.12.2026 (सोमवार)",
+      "pari": "pari1",
+      "pari_label": "प्रथम पारी (Morning)"
+    },
+    "groups": []
+  },
+  {
+    "meta": {
+      "id": "07B",
+      "slot_key": "07-12-2026 | पारी 2",
+      "date": "07-12-2026",
+      "date_label": "07.12.2026 (सोमवार)",
+      "pari": "pari2",
+      "pari_label": "द्वितीय पारी (Afternoon)"
+    },
+    "groups": []
+  },
+  {
+    "meta": {
+      "id": "12A",
+      "slot_key": "12-12-2026 | पारी 1",
+      "date": "12-12-2026",
+      "date_label": "12.12.2026 (शनिवार - संशोधित)",
+      "pari": "pari1",
+      "pari_label": "प्रथम पारी (Morning)"
+    },
+    "groups": [
+      {
+        "signature": "11: अर्थशास्त्र | 12: अर्थशास्त्र",
+        "classes": [
+          {
+            "class": "11",
+            "subjects": [
+              "अर्थशास्त्र"
+            ]
+          },
+          {
+            "class": "12",
+            "subjects": [
+              "अर्थशास्त्र"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "रा.उ.मा.वि. बड़ली (221755)",
+            "code": "221755",
+            "name": "रा.उ.मा.वि. बड़ली",
+            "stype": "राजकीय",
+            "peeo": "PEEO BARLI",
+            "email": "gsssbarliajm@gmail.com",
+            "mobile": "9950985201"
+          },
+          {
+            "label": "पीएम श्री रा.उ.मा.वि. देवलिया कलां (221754)",
+            "code": "221754",
+            "name": "पीएम श्री रा.उ.मा.वि. देवलिया कलां",
+            "stype": "राजकीय",
+            "peeo": "PEEO DEOLIYA KALAN",
+            "email": "deoliakalan105@gmail.com",
+            "mobile": "9414343109"
+          }
+        ]
+      },
+      {
+        "signature": "12: अर्थशास्त्र",
+        "classes": [
+          {
+            "class": "12",
+            "subjects": [
+              "अर्थशास्त्र"
+            ]
+          }
+        ],
+        "schools": [
+          {
+            "label": "रा.उ.मा.वि. भिनाय (221780)",
+            "code": "221780",
+            "name": "रा.उ.मा.वि. भिनाय",
+            "stype": "राजकीय",
+            "peeo": "PEEO BHINAY",
+            "email": "principalbhinai123@gmail.com",
+            "mobile": "9549240545"
+          }
+        ]
+      }
+    ]
+  }
+]
