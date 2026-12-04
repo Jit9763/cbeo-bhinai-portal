@@ -55,11 +55,12 @@ function fixAllDec04AndSyncNow() {
 
   // 4. Backfill all today's (04-12-2026) submissions from Form responses sheet into 04-12-2026 & Compiled_Attendance (+ PDF Links)
   var syncedCount = backfillDec04FromFormResponses(ss);
+  var cloudSynced = syncCloudSmtpLogToSheet(ss);
 
   var quotaLeft = 0;
   try { quotaLeft = MailApp.getRemainingDailyQuota(); } catch (e) {}
 
-  var msg = "✅ पूर्ण सुधार सफल!\n- " + fixedCount + " सेक्शन पर 'Submit' बटन ठीक किए गए।\n- आज के " + syncedCount + " विद्यालयों का डेटा व PDF लिंक 'Compiled_Attendance' (Col P) और '04-12-2026' में अपडेट हो गए।\n- शेष दैनिक ईमेल कोटा: " + quotaLeft + " | बकाया ईमेल भेजने हेतु चाहें तो 'sendPendingDec04Emails' चलाएं।";
+  var msg = "✅ पूर्ण सुधार सफल!\n- " + fixedCount + " सेक्शन पर 'Submit' बटन ठीक किए गए।\n- आज के " + syncedCount + " विद्यालयों का डेटा व PDF लिंक 'Compiled_Attendance' (Col P) और '04-12-2026' में अपडेट हो गए (Cloud SMTP सिंक: " + cloudSynced + ")।\n- शेष Apps Script कोटा: " + quotaLeft + " | हर 30 मिनट का क्लाउड रीट्राई व 24x7 GitHub SMTP ऑटो सक्रिय है।";
   Logger.log(msg);
   try { ss.toast(msg, "04 दिसंबर पूर्ण सुधार सफल!", 15); } catch (e) {}
 }
@@ -637,8 +638,47 @@ function setupAutoEmailRetryTrigger() {
   Logger.log("✓ क्लाउड ऑटो-ईमेल रीट्राई ट्रिगर (हर 30 मिनट) सफलतापूर्वक स्थापित हो गया!");
 }
 
+function syncCloudSmtpLogToSheet(ss) {
+  var compSheet = ss.getSheetByName("Compiled_Attendance");
+  if (!compSheet || compSheet.getLastRow() < 2) return 0;
+
+  var logMap = {};
+  try {
+    var url = "https://raw.githubusercontent.com/Jit9763/cbeo-bhinai-portal/main/data/smtp_sent_log.json?t=" + Date.now();
+    var res = UrlFetchApp.fetch(url, { muteHttpExceptions: true });
+    if (res.getResponseCode() === 200) {
+      logMap = JSON.parse(res.getContentText() || "{}");
+    }
+  } catch (e) {
+    return 0;
+  }
+
+  var data = compSheet.getDataRange().getValues();
+  var updated = 0;
+  for (var r = 1; r < data.length; r++) {
+    var st = String(data[r][14] || "").trim();
+    if (st.indexOf("Emailed") === 0 || st.indexOf("Sent") === 0) continue;
+
+    var schoolLabel = String(data[r][3] || "").trim();
+    var dCell = data[r][6];
+    var dateStr = (dCell instanceof Date)
+      ? Utilities.formatDate(dCell, "GMT+5:30", "dd-MM-yyyy")
+      : String(dCell || "").trim();
+    var pariName = String(data[r][7] || "").trim();
+    var key = schoolLabel + "||" + dateStr + "||" + pariName;
+
+    if (logMap[key]) {
+      compSheet.getRange(r + 1, 15).setValue(logMap[key]);
+      updated++;
+    }
+  }
+  if (updated > 0) Logger.log("✓ Synced " + updated + " Cloud SMTP sent statuses back into Compiled_Attendance.");
+  return updated;
+}
+
 function autoRetryPendingEmailsCloud() {
   var ss = SpreadsheetApp.openById(MASTER_SPREADSHEET_ID);
+  syncCloudSmtpLogToSheet(ss);
   var compSheet = ss.getSheetByName("Compiled_Attendance");
   if (!compSheet || compSheet.getLastRow() < 2) return;
 
