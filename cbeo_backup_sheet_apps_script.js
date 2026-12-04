@@ -241,18 +241,19 @@ function handleRequest(e, method) {
       var subject = params.subject || ("कार्यालय CBEO भिनाय (अजमेर) - दैनिक लंबित रिपोर्ट");
       var body = params.body || "CBEO Bhinai Automated Compliance Report";
       var htmlBody = params.html_body || null;
+      var attachments = [];
+      if (params.attachment_b64) {
+        try {
+          var bytes = Utilities.base64Decode(params.attachment_b64);
+          attachments.push(Utilities.newBlob(bytes, 'application/pdf', params.attachment_name || 'Receipt.pdf'));
+        } catch (attErr) {}
+      }
 
       if (emailTo) {
-        if (htmlBody) {
-          MailApp.sendEmail({
-            to: emailTo,
-            subject: subject,
-            body: body,
-            htmlBody: htmlBody
-          });
-        } else {
-          MailApp.sendEmail(emailTo, subject, body);
-        }
+        var mailOpts = { to: emailTo, subject: subject, body: body };
+        if (htmlBody) mailOpts.htmlBody = htmlBody;
+        if (attachments.length > 0) mailOpts.attachments = attachments;
+        MailApp.sendEmail(mailOpts);
         output.success = true;
         output.message = "ईमेल सफलतापूर्वक प्रेषित: " + emailTo;
         logAudit(ss, "Google Apps Script Engine", "ईमेल प्रेषण", emailTo, subject);
